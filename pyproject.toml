@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sar-doppler-2d-currents"
+version = "0.1.0"
+description = "Physics-guided uncertainty-aware inversion of 2-D ocean surface currents from SAR Doppler radial observations."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [
+  {name = "Yuting Zhu"},
+]
+dependencies = [
+  "numpy>=1.23",
+  "matplotlib>=3.7",
+  "PyYAML>=6.0",
+  "torch>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "ruff>=0.5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

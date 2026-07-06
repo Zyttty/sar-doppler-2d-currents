@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Do not commit private full-data products or trained paper checkpoints.
+data/
+outputs/
+runs/
+wandb/
+*.ckpt
+*.pth
+*.pt
+*.nc
+*.tif
+*.SAFE/
+
+# Keep the lightweight demo checkpoint if intentionally added later.
+!checkpoints/README.md
+
+# Keep reduced visualization examples shipped with the repository.
+!examples/strong_current_cases/data/
+!examples/strong_current_cases/data/*.npz

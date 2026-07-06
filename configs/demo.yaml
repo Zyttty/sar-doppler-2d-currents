@@ -1,0 +1,26 @@
+model:
+  family: uncertainty_residual_unet
+  in_channels: 8
+  base_dim: 16
+  dropout: 0.05
+  norm_type: groupnorm
+  groupnorm_groups: 4
+  sar_indices: [0, 1, 2, 3, 4, 5, 6, 7]
+  env_indices: []
+
+channels:
+  u_sar_radial: 0
+  range_x: 1
+  range_y: 2
+  u0: 3
+  v0: 4
+  valid_mask: 5
+  land_mask: 6
+  radial_reliability: 7
+
+loss:
+  hf_supervision_weight: 1.0
+  radial_weight: 0.2
+  smoothness_weight: 0.01
+  divergence_weight: 0.01
+  prior_weight: 0.001
